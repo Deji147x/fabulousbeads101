@@ -1,0 +1,9 @@
+{
+  "name": "fabulousbeads101",
+  "private": true,
+  "type": "module",
+  "description": "Fabulous Beads 101 landing page with a live sales and booking chat (Vercel functions in /api).",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.20.0" }
+}
