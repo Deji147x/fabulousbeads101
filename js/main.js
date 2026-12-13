@@ -76,6 +76,35 @@
     });
   }
 
+  // Shop filters
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('.product');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { c.classList.toggle('active', c === chip); c.setAttribute('aria-pressed', String(c === chip)); });
+      products.forEach(function (p) {
+        p.hidden = !(f === 'all' || (' ' + p.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1);
+      });
+    });
+  });
+
+  // "Request This" / "Customize" on a product pre-fills the idea field
+  document.querySelectorAll('[data-product]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var idea = form && form.idea;
+      if (idea && !idea.value) idea.value = 'I would like this item (or a custom version): ' + el.getAttribute('data-product') + '\n';
+    });
+  });
+
+  // Social links not yet configured (href="#") don't jump the page
+  document.querySelectorAll('[data-social]').forEach(function (a) {
+    if (a.getAttribute('href') === '#') {
+      a.removeAttribute('target');
+      a.addEventListener('click', function (e) { e.preventDefault(); });
+    }
+  });
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

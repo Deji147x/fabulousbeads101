@@ -7,6 +7,8 @@
   --rose: #e88aa6;         /* headline pink */
   --rose-deep: #c2486c;    /* accessible pink on light */
   --silver: #c9c9cc;       /* logo box */
+  --store: #6b666a;        /* fabulousbeads101.com shop background */
+  --orchid: #ec9fd6;       /* fabulousbeads101.com shop pink text/prices */
   --cream: #fbf5f7;        /* soft light section */
   --white: #ffffff;
   --muted: #b8aeb2;
@@ -59,7 +61,10 @@ p { margin: 0 0 1em; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(20,16,18,.94); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(244,182,200,.15); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-.brand img { width: 180px; height: auto; }
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
+.brand .logo-mark { width: 56px; height: 52px; object-fit: cover; border-radius: 8px; }
+.brand-text { color: var(--white); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; font-size: .82rem; }
+.brand-text em { color: var(--pink); font-style: normal; }
 .site-nav { display: flex; align-items: center; gap: 1.3rem; }
 .site-nav a:not(.btn) { color: var(--white); text-decoration: none; font-weight: 500; font-size: .93rem; }
 .site-nav a:not(.btn):hover { color: var(--pink); }
@@ -176,6 +181,61 @@ p { margin: 0 0 1em; }
 .site-footer a { color: var(--pink); text-decoration: none; }
 .copyright { text-align: center; margin: 2.5rem 0 0; font-size: .82rem; }
 
+/* Hero mosaic */
+.hero-media.mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.hero-media.mosaic img { aspect-ratio: 1; border-radius: 20px; }
+.hero-media.mosaic img:nth-child(2) { transform: translateY(1.6rem); }
+.hero-media.mosaic img:nth-child(4) { transform: translateY(1.6rem); }
+.hero-media.mosaic .badge-float { bottom: -1rem; }
+
+/* Shop (mirrors the store's gray + orchid palette) */
+.section-store { background: var(--store); color: #f3eaf0; }
+.section-store h2, .section-store .eyebrow { color: var(--white); }
+.section-store a:not(.btn) { color: var(--orchid); }
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 2rem; }
+.chip { border: 1.5px solid var(--orchid); background: transparent; color: var(--white); padding: .5rem 1rem; border-radius: 999px; font: 600 .88rem var(--font); cursor: pointer; }
+.chip.active, .chip:hover { background: var(--orchid); color: var(--ink); }
+.products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
+.product { background: #5d585c; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.product:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(0,0,0,.25); }
+.product[hidden] { display: none; }
+.product img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.product-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+.product h3 { font-family: var(--font); font-size: .98rem; font-weight: 600; color: var(--orchid); margin: .4rem 0; line-height: 1.35; }
+.product p { font-size: .86rem; color: #e6dbe2; margin-bottom: .6rem; flex: 1; }
+.product .price { font-size: 1.35rem; font-weight: 700; color: var(--orchid); flex: 0; margin: 0 0 .8rem; }
+.tag { align-self: flex-start; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: .2rem .6rem; border-radius: 999px; background: rgba(255,255,255,.14); color: var(--white); }
+.tag.sold { background: #24262e; color: var(--pink); }
+.product-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.product-actions .btn { flex: 1 1 auto; white-space: nowrap; padding: .55rem .8rem; font-size: .85rem; }
+.btn-ghost { border-color: rgba(255,255,255,.5); color: var(--white); }
+.fineprint.light { color: #ddd2d8; }
+
+/* Beaded treasures */
+.beaded { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
+.beaded-photo { margin: 0; }
+.beaded-photo img { border-radius: 22px; box-shadow: var(--shadow); }
+.bead-list { list-style: none; padding: 0; margin: 0 0 .5rem; display: grid; grid-template-columns: 1fr 1fr; gap: .4rem 1rem; }
+.bead-list li::before { content: "\25C6"; color: var(--rose); margin-right: .5rem; font-size: .7rem; }
+
+/* Social */
+.social { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; gap: .6rem; flex-wrap: wrap; }
+.social a { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(244,182,200,.14); color: var(--pink); transition: background .15s, color .15s; }
+.social a:hover { background: var(--pink); color: var(--ink); }
+.social-lg a { width: 46px; height: 46px; }
+.follow-label { margin: 1.6rem 0 0; font-weight: 700; color: var(--white); }
+.footer-logo { border-radius: 10px; margin-bottom: 1rem; }
+.legal { text-align: center; border-top: 1px solid rgba(255,255,255,.08); margin-top: 2.5rem; padding-top: 1.5rem; }
+.legal nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; }
+.payments { font-size: .82rem; }
+
+/* Legal pages */
+.legal-page { padding: 3.5rem 0 5rem; }
+.legal-page h1 { font-size: clamp(2rem, 4vw, 2.8rem); }
+.legal-page h2 { font-size: 1.4rem; margin-top: 2.2rem; }
+.legal-page .updated { color: #7a6d72; }
+.legal-page .note { background: var(--cream); border-left: 4px solid var(--rose); padding: 1rem 1.2rem; border-radius: 10px; font-size: .92rem; }
+
 /* Sticky mobile CTA */
 .mobile-cta { display: none; }
 
@@ -183,6 +243,8 @@ p { margin: 0 0 1em; }
 @media (max-width: 980px) {
   .hero-grid, .occasions, .about, .order-grid { grid-template-columns: 1fr; }
   .hero-media { max-width: 480px; margin-inline: auto; }
+  .products { grid-template-columns: repeat(2, 1fr); }
+  .beaded { grid-template-columns: 1fr; }
   .offer-grid, .service-grid, .steps, .area-grid { grid-template-columns: 1fr; }
   .offer-card.featured { transform: none; }
   .trust-grid { grid-template-columns: repeat(2, 1fr); }
@@ -207,7 +269,11 @@ p { margin: 0 0 1em; }
   body { font-size: 16px; }
   .field-row { grid-template-columns: 1fr; }
   .trust-grid { grid-template-columns: 1fr; }
-  .gallery { grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .products { gap: .7rem; }
+  .product-body { padding: .8rem; }
+  .product p:not(.price) { display: none; }
+  .bead-list { grid-template-columns: 1fr; }
+  .brand-text { display: none; }
   .badge-float { left: .6rem; }
   .cta-row .btn { width: 100%; }
 }
