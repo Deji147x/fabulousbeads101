@@ -181,7 +181,7 @@ async function runTool(tu, ctx, deliver, captured) {
     return { type: "tool_result", tool_use_id: tu.id, is_error: true, content: `Missing or invalid: ${errors.join(", ")}. Ask the visitor for it.` };
   }
   const result = await deliver(lead);
-  captured.push({ kind: lead.kind, ref: result.ref, saved: result.ok, name: lead.name, appointment_type: lead.appointment_type, preferred_date: lead.preferred_date, preferred_time: lead.preferred_time });
+  captured.push({ kind: lead.kind, ref: result.ref, saved: result.ok, name: lead.name, phone: lead.phone, email: lead.email, appointment_type: lead.appointment_type, preferred_date: lead.preferred_date, preferred_time: lead.preferred_time });
   return {
     type: "tool_result",
     tool_use_id: tu.id,

@@ -58,6 +58,7 @@ test("tool loop saves an appointment and returns a reference", async () => {
   assert.equal(r.reply, "Booked! Christina will confirm.");
   assert.equal(delivered[0].kind, "appointment");
   assert.equal(r.captured[0].ref, "FB-TEST01");
+  assert.equal(r.captured[0].phone, "(410) 555-0101"); // widget reuses it so forms don't ask again
   const toolResult = c.calls[1].messages.at(-1).content[0];
   assert.equal(toolResult.type, "tool_result");
   assert.match(toolResult.content, /FB-TEST01/);

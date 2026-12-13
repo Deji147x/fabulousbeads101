@@ -213,6 +213,8 @@ import KB from "./kb.js";
   function onCaptured(c) {
     if (!c.saved) return;
     const lead = { ...(state.lead || {}), name: c.name, ref: c.ref };
+    if (c.phone) lead.phone = c.phone;
+    if (c.email) lead.email = c.email;
     state.lead = lead; store.set("fb101-lead", lead);
     const card = document.createElement("div"); card.className = "fbchat-ok";
     card.textContent = c.kind === "appointment"
