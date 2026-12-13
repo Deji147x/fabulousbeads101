@@ -5,7 +5,7 @@
   --ink-3: #2b2327;
   --pink: #f4b6c8;         /* blush pink (name banner) */
   --rose: #e88aa6;         /* headline pink */
-  --rose-deep: #c2486c;    /* accessible pink on light */
+  --rose-deep: #a8355a;    /* accessible pink on light */
   --silver: #c9c9cc;       /* logo box */
   --store: #6b666a;        /* fabulousbeads101.com shop background */
   --orchid: #ec9fd6;       /* fabulousbeads101.com shop pink text/prices */
@@ -29,7 +29,8 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 4.2rem); }
 h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
 h3 { font-size: 1.3rem; }
 p { margin: 0 0 1em; }
-.script { font-family: var(--script); font-weight: 400; color: var(--pink); font-size: 1.25em; line-height: 1; }
+.script { font-family: var(--script); font-weight: 400; color: var(--rose-deep); font-size: 1.25em; line-height: 1; }
+.hero .script, .section-dark .script { color: var(--pink); }
 .container { width: min(1160px, 92%); margin-inline: auto; }
 .narrow { width: min(820px, 92%); }
 .center { text-align: center; margin-top: 2rem; }
@@ -170,7 +171,8 @@ p { margin: 0 0 1em; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .form-actions { display: grid; gap: .7rem; }
 .order-form .btn-outline { color: var(--ink); border-color: var(--ink); }
-.form-note { font-size: .85rem; color: #7a6d72; margin: 1rem 0 0; }
+.form-note { font-size: .85rem; color: #6b5f64; margin: 1rem 0 0; }
+.order-form a { color: var(--rose-deep) !important; }
 .form-note.error { color: #b00020; font-weight: 600; }
 
 /* Footer */
@@ -191,12 +193,12 @@ p { margin: 0 0 1em; }
 /* Shop (mirrors the store's gray + orchid palette) */
 .section-store { background: var(--store); color: #f3eaf0; }
 .section-store h2, .section-store .eyebrow { color: var(--white); }
-.section-store a:not(.btn) { color: var(--orchid); }
+.section-store a:not(.btn) { color: var(--white); text-decoration: underline; text-decoration-color: var(--orchid); text-underline-offset: 3px; }
 .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 2rem; }
 .chip { border: 1.5px solid var(--orchid); background: transparent; color: var(--white); padding: .5rem 1rem; border-radius: 999px; font: 600 .88rem var(--font); cursor: pointer; }
 .chip.active, .chip:hover { background: var(--orchid); color: var(--ink); }
 .products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
-.product { background: #5d585c; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.product { background: #474247; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
 .product:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(0,0,0,.25); }
 .product[hidden] { display: none; }
 .product img { aspect-ratio: 1; object-fit: cover; width: 100%; }
@@ -209,7 +211,7 @@ p { margin: 0 0 1em; }
 .product-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
 .product-actions .btn { flex: 1 1 auto; white-space: nowrap; padding: .55rem .8rem; font-size: .85rem; }
 .btn-ghost { border-color: rgba(255,255,255,.5); color: var(--white); }
-.fineprint.light { color: #ddd2d8; }
+.fineprint.light { color: #ffffff; }
 
 /* Beaded treasures */
 .beaded { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
