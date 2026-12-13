@@ -11,6 +11,8 @@ A static, responsive, SEO-optimized landing page for **Fabulous Beads 101** (Chr
 | `css/styles.css` | Flyer palette (black `#141012`, blush `#f4b6c8`, rose `#e88aa6`) plus store palette (gray `#6b666a`, orchid `#ec9fd6`) |
 | `js/main.js` | Mobile nav, shop filters, email/text order form, CTA events (GA4/Meta Pixel ready) |
 | `images/products/` | 24 product photos cropped from the fabulousbeads101.com shop |
+| `images/logo-*-gold.png`, `logo-gold-640.png` | Gold logo with transparent background (full lockup and FB monogram) |
+| `favicon.ico`, `images/icon-512.png`, `images/apple-touch-icon.png` | Browser tab and home-screen icons from the FB monogram |
 | `robots.txt`, `sitemap.xml` (with image sitemap), `llms.txt` | Crawl and AI-discovery files |
 
 ## To-do before launch

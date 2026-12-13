@@ -8,7 +8,9 @@
   --rose-deep: #a8355a;    /* accessible pink on light */
   --silver: #c9c9cc;       /* logo box */
   --store: #6b666a;        /* fabulousbeads101.com shop background */
-  --orchid: #ec9fd6;       /* fabulousbeads101.com shop pink text/prices */
+  --orchid: #ec9fd6;
+  --gold: #d9a948;          /* gold logo */
+  --gold-2: #f3d27a;       /* fabulousbeads101.com shop pink text/prices */
   --cream: #fbf5f7;        /* soft light section */
   --white: #ffffff;
   --muted: #b8aeb2;
@@ -60,12 +62,12 @@ p { margin: 0 0 1em; }
 .offer-bar a { color: var(--ink); font-weight: 800; }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(20,16,18,.94); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(244,182,200,.15); }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(0,0,0,.94); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(217,169,72,.35); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
-.brand .logo-mark { width: 56px; height: 52px; object-fit: cover; border-radius: 8px; }
+.brand .logo-mark { width: auto; height: 46px; }
 .brand-text { color: var(--white); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; font-size: .82rem; }
-.brand-text em { color: var(--pink); font-style: normal; }
+.brand-text em { color: var(--gold-2); font-style: normal; }
 .site-nav { display: flex; align-items: center; gap: 1.3rem; }
 .site-nav a:not(.btn) { color: var(--white); text-decoration: none; font-weight: 500; font-size: .93rem; }
 .site-nav a:not(.btn):hover { color: var(--pink); }
@@ -73,7 +75,7 @@ p { margin: 0 0 1em; }
 .nav-toggle span { display: block; width: 26px; height: 2px; background: var(--white); margin: 6px 0; transition: .2s; }
 
 /* Hero */
-.hero { background: radial-gradient(ellipse at 80% 20%, rgba(232,138,166,.22), transparent 55%), var(--ink); color: var(--white); padding: clamp(3rem, 7vw, 6rem) 0; overflow: hidden; }
+.hero { background: radial-gradient(ellipse at 80% 20%, rgba(232,138,166,.2), transparent 55%), radial-gradient(ellipse at 10% 0%, rgba(217,169,72,.14), transparent 45%), #000; color: var(--white); padding: clamp(3rem, 7vw, 6rem) 0; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
 .hero h1 { color: var(--white); }
 .hero .lead { color: #e9dfe3; max-width: 36rem; }
@@ -176,7 +178,7 @@ p { margin: 0 0 1em; }
 .form-note.error { color: #b00020; font-weight: 600; }
 
 /* Footer */
-.site-footer { background: #0c0a0b; color: var(--muted); padding: 3.5rem 0 6rem; font-size: .93rem; }
+.site-footer { background: #000; color: var(--muted); padding: 3.5rem 0 6rem; font-size: .93rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
 .site-footer h3 { color: var(--white); font-family: var(--font); font-size: 1rem; text-transform: uppercase; letter-spacing: .12em; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
@@ -226,7 +228,8 @@ p { margin: 0 0 1em; }
 .social a:hover { background: var(--pink); color: var(--ink); }
 .social-lg a { width: 46px; height: 46px; }
 .follow-label { margin: 1.6rem 0 0; font-weight: 700; color: var(--white); }
-.footer-logo { border-radius: 10px; margin-bottom: 1rem; }
+.footer-logo { width: 240px; height: auto; margin-bottom: 1rem; }
+.hero-logo { width: clamp(200px, 26vw, 300px); height: auto; margin: 0 0 1.2rem -8px; }
 .legal { text-align: center; border-top: 1px solid rgba(255,255,255,.08); margin-top: 2.5rem; padding-top: 1.5rem; }
 .legal nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; }
 .payments { font-size: .82rem; }
