@@ -22,7 +22,7 @@
   --script: "Great Vibes", "Brush Script MT", cursive;
 }
 *,*::before,*::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 body { margin: 0; font-family: var(--font); color: var(--text); background: var(--white); line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--rose-deep); }
@@ -63,10 +63,10 @@ p { margin: 0 0 1em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(0,0,0,.94); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(217,169,72,.35); }
-.header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
-.brand .logo-mark { width: auto; height: 46px; }
-.brand-text { color: var(--white); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; font-size: .82rem; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+.brand { display: flex; flex-direction: column; align-items: center; gap: 2px; text-decoration: none; line-height: 1; }
+.brand .logo-mark { width: auto; height: 50px; }
+.brand-text { color: var(--white); font-weight: 600; letter-spacing: .28em; text-transform: uppercase; font-size: .62rem; white-space: nowrap; padding-left: .28em; }
 .brand-text em { color: var(--gold-2); font-style: normal; }
 .site-nav { display: flex; align-items: center; gap: 1.3rem; }
 .site-nav a:not(.btn) { color: var(--white); text-decoration: none; font-weight: 500; font-size: .93rem; }
@@ -258,7 +258,7 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 860px) {
   .nav-toggle { display: block; }
-  .site-nav { position: absolute; top: 76px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--ink); padding: .5rem 4% 1.2rem; display: none; border-bottom: 1px solid rgba(244,182,200,.2); }
+  .site-nav { position: absolute; top: 84px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--ink); padding: .5rem 4% 1.2rem; display: none; border-bottom: 1px solid rgba(244,182,200,.2); }
   .site-nav.open { display: flex; }
   .site-nav a:not(.btn) { padding: .85rem 0; border-bottom: 1px solid rgba(255,255,255,.06); }
   .site-nav .btn { margin-top: 1rem; }
@@ -277,7 +277,6 @@ p { margin: 0 0 1em; }
   .product-body { padding: .8rem; }
   .product p:not(.price) { display: none; }
   .bead-list { grid-template-columns: 1fr; }
-  .brand-text { display: none; }
   .badge-float { left: .6rem; }
   .cta-row .btn { width: 100%; }
 }
