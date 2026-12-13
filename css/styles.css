@@ -229,7 +229,6 @@ p { margin: 0 0 1em; }
 .social-lg a { width: 46px; height: 46px; }
 .follow-label { margin: 1.6rem 0 0; font-weight: 700; color: var(--white); }
 .footer-logo { width: 240px; height: auto; margin-bottom: 1rem; }
-.hero-logo { width: clamp(200px, 26vw, 300px); height: auto; margin: 0 0 1.2rem -8px; }
 .legal { text-align: center; border-top: 1px solid rgba(255,255,255,.08); margin-top: 2.5rem; padding-top: 1.5rem; }
 .legal nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.4rem; }
 .payments { font-size: .82rem; }
